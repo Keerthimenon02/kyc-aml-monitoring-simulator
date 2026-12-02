@@ -1,0 +1,112 @@
+{
+  "seed": 42,
+  "customers": 300,
+  "transactions": 12248,
+  "injected": 24,
+  "typology_counts": {
+    "pass_through": 8,
+    "structuring": 8,
+    "high_risk_jurisdiction": 8
+  },
+  "detectors": [
+    {
+      "detector": "Structuring rule",
+      "alerts": 8,
+      "true_positives": 8,
+      "false_positives": 0,
+      "false_negatives": 16,
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5
+    },
+    {
+      "detector": "Pass-through rule",
+      "alerts": 7,
+      "true_positives": 7,
+      "false_positives": 0,
+      "false_negatives": 17,
+      "precision": 1.0,
+      "recall": 0.2917,
+      "f1": 0.4516
+    },
+    {
+      "detector": "High-risk jurisdiction rule",
+      "alerts": 17,
+      "true_positives": 16,
+      "false_positives": 1,
+      "false_negatives": 8,
+      "precision": 0.9412,
+      "recall": 0.6667,
+      "f1": 0.7805
+    },
+    {
+      "detector": "Inflow vs expected rule",
+      "alerts": 14,
+      "true_positives": 14,
+      "false_positives": 0,
+      "false_negatives": 10,
+      "precision": 1.0,
+      "recall": 0.5833,
+      "f1": 0.7368
+    },
+    {
+      "detector": "Rule-based (all four)",
+      "alerts": 25,
+      "true_positives": 24,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "precision": 0.96,
+      "recall": 1.0,
+      "f1": 0.9796
+    },
+    {
+      "detector": "Isolation Forest only",
+      "alerts": 21,
+      "true_positives": 15,
+      "false_positives": 6,
+      "false_negatives": 9,
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f1": 0.6667
+    },
+    {
+      "detector": "Combined queue",
+      "alerts": 31,
+      "true_positives": 24,
+      "false_positives": 7,
+      "false_negatives": 0,
+      "precision": 0.7742,
+      "recall": 1.0,
+      "f1": 0.8727
+    }
+  ],
+  "detection_by_typology": {
+    "high_risk_jurisdiction": {
+      "customers": 8,
+      "caught_by_rules": 8,
+      "caught_by_anomaly": 0,
+      "caught_by_any": 8
+    },
+    "pass_through": {
+      "customers": 8,
+      "caught_by_rules": 8,
+      "caught_by_anomaly": 7,
+      "caught_by_any": 8
+    },
+    "structuring": {
+      "customers": 8,
+      "caught_by_rules": 8,
+      "caught_by_anomaly": 8,
+      "caught_by_any": 8
+    }
+  },
+  "anomaly_only_alerts": 6,
+  "anomaly_only_false_positives": 6,
+  "thresholds": {
+    "structuring_min_count": 4,
+    "pass_through_ratio": 0.6,
+    "inflow_ratio_threshold": 4.0,
+    "contamination": 0.07
+  },
+  "alerts": 31
+}

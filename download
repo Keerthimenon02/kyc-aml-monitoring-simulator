@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/
+.DS_Store
+.freebuff-project-files.json
+.gh_device.json
+.gh_token
+bin/
